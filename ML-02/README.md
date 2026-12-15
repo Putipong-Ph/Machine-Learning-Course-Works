@@ -6,7 +6,6 @@
 
 ## 📁 โครงสร้างโปรเจกต์ (Project Structure)
 
-```text
 ML-02-Clustering/
 ├── spotify-dataset/        # ชุดข้อมูลเพลงจาก Spotify (dataset.csv)
 ├── figures/                # กราฟผลลัพธ์ทั้งหมด (.png)
