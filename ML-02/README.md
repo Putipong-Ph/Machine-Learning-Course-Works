@@ -6,19 +6,18 @@
 
 ## 📁 โครงสร้างโปรเจกต์ (Project Structure)
 
-ML-02-Clustering/
-├── spotify-dataset/        # ชุดข้อมูลเพลงจาก Spotify (dataset.csv)
-├── figures/                # กราฟผลลัพธ์ทั้งหมด (.png)
-├── results/                # ไฟล์ตารางผลลัพธ์ (.csv)
-├── load_data.py            # Step 1: โหลดข้อมูลและสุ่มตัวอย่าง 2,000 เพลง
-├── preprocess.py           # Step 2: ลบข้อมูลซ้ำและจัดการค่าผิดปกติ (Outliers)
-├── k_mean.py               # Step 3: ปรับสเกลข้อมูล, หาค่า Elbow (SSE), เทรน K-Means และทำ PCA
-├── evaluation.py           # Step 4: ประเมินผลโมเดล (Internal & External Metrics)
-├── tune_kmean.py           # Step 5: ทดลองจูนพารามิเตอร์ (Grid Search & Stability Test)
-├── plot_result.py          # Step 6: สร้างกราฟสรุปผลทั้งหมด
-├── k_cluster_run.py        # ไฟล์หลักสำหรับสั่งรันทุกขั้นตอนตามลำดับ
-├── requirements.txt        # รายชื่อไลบรารีที่ใช้งาน
-└── README.md               # เอกสารสรุปผลการทดลอง
+* **`spotify-dataset/`** — ชุดข้อมูลเพลงจาก Spotify (`dataset.csv`)
+* **`figures/`** — กราฟผลลัพธ์ทั้งหมด (`.png`)
+* **`results/`** — ไฟล์ตารางผลลัพธ์ (`.csv`)
+* **`load_data.py`** — Step 1: โหลดข้อมูลและสุ่มตัวอย่าง 2,000 เพลง
+* **`preprocess.py`** — Step 2: ลบข้อมูลซ้ำและจัดการค่าผิดปกติ (Outliers)
+* **`k_mean.py`** — Step 3: ปรับสเกลข้อมูล, หาค่า Elbow (SSE), เทรน K-Means และทำ PCA
+* **`evaluation.py`** — Step 4: ประเมินผลโมเดล (Internal & External Metrics)
+* **`tune_kmean.py`** — Step 5: ทดลองจูนพารามิเตอร์ (Grid Search & Stability Test)
+* **`plot_result.py`** — Step 6: สร้างกราฟสรุปผลทั้งหมด
+* **`k_cluster_run.py`** — ไฟล์หลักสำหรับสั่งรันทุกขั้นตอนตามลำดับ
+* **`requirements.txt`** — รายชื่อไลบรารีที่ใช้งาน
+* **`README.md`** — เอกสารสรุปผลการทดลอง
 
 ---
 
