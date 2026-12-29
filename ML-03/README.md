@@ -115,6 +115,6 @@
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
 
-## Summary
+## สรุป
 
 โมเดล Decision Tree สามารถจำแนกเพลง Spotify ออกเป็น 3 ระดับความนิยม ได้แก่ **Low**, **Medium** และ **High** โดยใช้คุณลักษณะทางเสียง 6 ตัว (`danceability`, `energy`, `loudness`, `acousticness`, `valence` และ `tempo`) ซึ่งหลังจากปรับจูนพารามิเตอร์ด้วย `GridSearchCV` (5-fold `StratifiedKFold`) ได้ค่าความแม่นยำ (Accuracy) เท่ากับ **[เติม Accuracy เช่น XX.X]%** การจูนช่วยให้ต้นไม้ถูกตัดแต่งให้กะทัดรัดขึ้นอย่างชัดเจนเมื่อเทียบกับโมเดล Baseline โดยลดขนาดไฟล์โมเดลจากประมาณ 311 KB เหลือประมาณ 5.7 KB และช่วยลดปัญหา Overfitting ได้ดี สำหรับฟีเจอร์ที่มีอิทธิพลต่อการจำแนกคลาสมากที่สุดคือ **[เติมชื่อฟีเจอร์อันดับ 1 จาก `05_best_feature_importance.csv`]** และ **[เติมอันดับ 2]** ทั้งนี้ หากเพิ่มฟีเจอร์ทางเสียงอื่นๆ (เช่น `speechiness`, `instrumentalness`, `duration_ms`) หรือลองใช้โมเดลแบบ Ensemble อย่าง Random Forest ก็อาจช่วยเพิ่มประสิทธิภาพในการทำนายได้ดียิ่งขึ้น
