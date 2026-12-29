@@ -1,0 +1,4 @@
+class,min_popularity,max_popularity
+Low,0,25
+Medium,26,50
+High,51,100
